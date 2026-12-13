@@ -1,0 +1,31 @@
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Sun, 13 Dec 2026 17:01:38 +0000
+Label: Aero Bosna
+Origin: Aero Bosna
+Suite: stable
+MD5Sum:
+ 2126046e88fda5648773bbdaeda5fbf5              148 Release
+ f93426e5d8f33478d03a12468c98d613             3161 main/binary-all/Packages
+ a1c508cf3a52d64e868bc9ab14a4c265             1588 main/binary-all/Packages.gz
+ c063309b68424016c69a45cc6c7c369e             4032 main/binary-amd64/Packages
+ 65dece273287f8c3c52bc57025e39580             2049 main/binary-amd64/Packages.gz
+SHA1:
+ 46659d39dd08c6737995073b965007ba322a0bd3              148 Release
+ fc913f71512abdda535fb1d57846f0127cbdb6d7             3161 main/binary-all/Packages
+ ee6343a36699f04ae15eaa2eaa36984c954d7293             1588 main/binary-all/Packages.gz
+ b8a4de49bb624324297ae87adce126d4f6ff8929             4032 main/binary-amd64/Packages
+ 52d1268672dd6b10eedbf8bf666bf5ce86793992             2049 main/binary-amd64/Packages.gz
+SHA256:
+ b4b6ea18f8eaac8e55fa80122c38a3c6b5c3078f9072a4728019e537934e1327              148 Release
+ 69d974912ef5965068cd2421a178a3de2d1434af232e5298dfee36fd9b7de530             3161 main/binary-all/Packages
+ 2d87aa7a3e168345f40625b38c531738077d8d082854a0b3053df03d2dfdb0e1             1588 main/binary-all/Packages.gz
+ c1bec62b9ae825f861969a466c99aa034c708a01ae395b8638bba9d15a73adf3             4032 main/binary-amd64/Packages
+ 45c9ed9ddf7d905e1bbe44e2d04f3bcee06b47e68cf262be43efce3646893817             2049 main/binary-amd64/Packages.gz
+SHA512:
+ be4f89b55b3a6653ff17c188e912ec80c65a450e63383dfbd0322b5eb7ed6efd10358b3e08f115c374760290c733cfc86a8b8620ba3d18e8ec169c5ce73cbae8              148 Release
+ b186e41037cff48519cc38abbb975826de12ca565cae6ef60b3ab69ec6abff56f039ec04f7cf09659e194f45ad7d8866982c5f422e11e02e100ec9d51b38d0cb             3161 main/binary-all/Packages
+ ded2d7864f01de6d7063003ae3e441f0c36b9282f5bcefd3ec29764173a3de5dcbcff56275768f728dd4013d619249d8c41b4da734bdfbae4c4bbf2878cc49cd             1588 main/binary-all/Packages.gz
+ 6c55aa57288bed07ec2e36ed080f18b876800cb8b14c633b6218fb2dbc322febf83b20ed805e8468af27fa975420e91c74c900f7fd79d90869ec0abfd44d81e1             4032 main/binary-amd64/Packages
+ 1255e53ad8cbdb1fe14963a965499d0f28e3fb9180763b66366d0790fc12b7d32fac2a3c8ae6c0e1e1a535e6a2ca58a7c95b6b26b765a15e4c4f8cd085e4cece             2049 main/binary-amd64/Packages.gz
